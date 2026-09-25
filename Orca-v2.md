@@ -608,12 +608,12 @@ h6,
   position: static;
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  align-items: flex-start;
   top: auto;
   left: auto;
   width: auto;
   height: auto;
-  margin: 0 6.5em 0.7em 0;
+  margin: 0 56px 0.8em -13px;
   padding: 0;
   list-style: none;
 }
@@ -624,12 +624,19 @@ h6,
   float: none;
   top: auto;
   left: auto;
+  flex: 1 1 50px;
   width: auto;
+  min-width: 50px;
+  max-width: 56px;
   height: auto;
-  margin: 0 7px 7px 0;
+  margin: 0 6px 8px 0;
   padding: 0;
   background: none;
   border: none;
+}
+
+#outer #main .blurb ul.required-tags li:last-child {
+  margin-right: 0;
 }
 
 #outer #main .blurb ul.required-tags li > a {
@@ -642,16 +649,18 @@ h6,
   border: none;
   background: none;
   box-shadow: none;
+  overflow: visible;
 }
 
 #outer #main .blurb ul.required-tags li > a > span {
   position: relative;
   display: block;
   box-sizing: border-box;
-  width: 30px;
-  height: 30px;
+  width: auto;
+  height: auto;
+  min-height: 30px;
   margin: 0;
-  padding: 0;
+  padding: 30px 0 0;
   border: none;
   border-radius: 0;
   background: none;
@@ -678,54 +687,152 @@ h6,
 }
 
 #outer #main .blurb ul.required-tags li > a > span > span.text {
-  position: absolute;
-  display: block;
-  width: 1px;
-  height: 1px;
-  margin: 0;
+  position: static;
+  display: flex;
+  justify-content: center;
+  width: auto;
+  height: auto;
+  margin: 4px 4px 0;
   padding: 0;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
+  overflow: visible;
+  clip: auto;
   border: none;
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+  text-indent: 0;
+  visibility: visible;
+}
+
+#outer #main .blurb ul.required-tags li > a > span.warning-choosenotto > span.text {
+  margin: 4px -4px 0;
+}
+
+#outer #main .blurb ul.required-tags li > a > span > span.text:before {
+  display: block;
+  color: rgba(231, 235, 210, 0.85);
+  font-family: Futura, "Futura PT", "Century Gothic", "Avenir Next", "Trebuchet MS", sans-serif;
+  font-size: 9px;
+  font-weight: bold;
+  letter-spacing: 0.02em;
+  line-height: 11px;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: normal;
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+#outer #main .blurb ul.required-tags li > a > span.rating-general-audience > span.text:before {
+  content: "general";
+}
+
+#outer #main .blurb ul.required-tags li > a > span.rating-teen > span.text:before {
+  content: "teen";
+}
+
+#outer #main .blurb ul.required-tags li > a > span.rating-mature > span.text:before {
+  content: "mature";
+}
+
+#outer #main .blurb ul.required-tags li > a > span.rating-explicit > span.text:before {
+  content: "explicit";
+}
+
+#outer #main .blurb ul.required-tags li > a > span.rating-notrated > span.text:before {
+  content: "not rated";
+}
+
+#outer #main .blurb ul.required-tags li > a > span.warning-no > span.text:before {
+  content: "no warnings";
+}
+
+#outer #main .blurb ul.required-tags li > a > span.warning-yes > span.text:before {
+  content: "warnings";
+}
+
+#outer #main .blurb ul.required-tags li > a > span.warning-choosenotto > span.text:before {
+  content: "chose not to warn";
+}
+
+#outer #main .blurb ul.required-tags li > a > span.category-gen > span.text:before {
+  content: "gen";
+}
+
+#outer #main .blurb ul.required-tags li > a > span.category-het > span.text:before {
+  content: "f/m";
+}
+
+#outer #main .blurb ul.required-tags li > a > span.category-slash > span.text:before {
+  content: "m/m";
+}
+
+#outer #main .blurb ul.required-tags li > a > span.category-femslash > span.text:before {
+  content: "f/f";
+}
+
+#outer #main .blurb ul.required-tags li > a > span.category-multi > span.text:before {
+  content: "multi";
+}
+
+#outer #main .blurb ul.required-tags li > a > span.category-other > span.text:before {
+  content: "other";
+}
+
+#outer #main .blurb ul.required-tags li > a > span.category-none > span.text:before {
+  content: "no category";
+}
+
+#outer #main .blurb ul.required-tags li > a > span.complete-yes > span.text:before {
+  content: "complete";
+}
+
+#outer #main .blurb ul.required-tags li > a > span.complete-no > span.text:before {
+  content: "wip";
+}
+
+#outer #main .blurb ul.required-tags li > a > span.external-work > span.text:before {
+  content: "external";
 }
 
 #outer #main .blurb ul.required-tags li > a > span.rating-general-audience {
-  background-image: linear-gradient(#5cc8a0, #5cc8a0), linear-gradient(rgba(231, 235, 210, 0.2), rgba(231, 235, 210, 0.2)), linear-gradient(rgba(231, 235, 210, 0.2), rgba(231, 235, 210, 0.2)), linear-gradient(rgba(231, 235, 210, 0.2), rgba(231, 235, 210, 0.2));
-  background-size: 5px 6px, 5px 12px, 5px 18px, 5px 24px;
-  background-position: 2px 21px, 9px 15px, 16px 9px, 23px 3px;
+  background-image: linear-gradient(90deg, rgba(92, 200, 160, 0) 2px, #5cc8a0 2px, #5cc8a0 7px, rgba(92, 200, 160, 0) 7px), linear-gradient(90deg, rgba(231, 235, 210, 0) 9px, rgba(231, 235, 210, 0.2) 9px, rgba(231, 235, 210, 0.2) 14px, rgba(231, 235, 210, 0) 14px), linear-gradient(90deg, rgba(231, 235, 210, 0) 16px, rgba(231, 235, 210, 0.2) 16px, rgba(231, 235, 210, 0.2) 21px, rgba(231, 235, 210, 0) 21px), linear-gradient(90deg, rgba(231, 235, 210, 0) 23px, rgba(231, 235, 210, 0.2) 23px, rgba(231, 235, 210, 0.2) 28px, rgba(231, 235, 210, 0) 28px);
+  background-size: 30px 6px, 30px 12px, 30px 18px, 30px 24px;
+  background-position: 50% 21px, 50% 15px, 50% 9px, 50% 3px;
   background-repeat: no-repeat;
 }
 
 #outer #main .blurb ul.required-tags li > a > span.rating-teen {
-  background-image: linear-gradient(#1874d2, #1874d2), linear-gradient(#1874d2, #1874d2), linear-gradient(rgba(231, 235, 210, 0.2), rgba(231, 235, 210, 0.2)), linear-gradient(rgba(231, 235, 210, 0.2), rgba(231, 235, 210, 0.2));
-  background-size: 5px 6px, 5px 12px, 5px 18px, 5px 24px;
-  background-position: 2px 21px, 9px 15px, 16px 9px, 23px 3px;
+  background-image: linear-gradient(90deg, rgba(24, 116, 210, 0) 2px, #1874d2 2px, #1874d2 7px, rgba(24, 116, 210, 0) 7px), linear-gradient(90deg, rgba(24, 116, 210, 0) 9px, #1874d2 9px, #1874d2 14px, rgba(24, 116, 210, 0) 14px), linear-gradient(90deg, rgba(231, 235, 210, 0) 16px, rgba(231, 235, 210, 0.2) 16px, rgba(231, 235, 210, 0.2) 21px, rgba(231, 235, 210, 0) 21px), linear-gradient(90deg, rgba(231, 235, 210, 0) 23px, rgba(231, 235, 210, 0.2) 23px, rgba(231, 235, 210, 0.2) 28px, rgba(231, 235, 210, 0) 28px);
+  background-size: 30px 6px, 30px 12px, 30px 18px, 30px 24px;
+  background-position: 50% 21px, 50% 15px, 50% 9px, 50% 3px;
   background-repeat: no-repeat;
 }
 
 #outer #main .blurb ul.required-tags li > a > span.rating-mature {
-  background-image: linear-gradient(#f5b83d, #f5b83d), linear-gradient(#f5b83d, #f5b83d), linear-gradient(#f5b83d, #f5b83d), linear-gradient(rgba(231, 235, 210, 0.2), rgba(231, 235, 210, 0.2));
-  background-size: 5px 6px, 5px 12px, 5px 18px, 5px 24px;
-  background-position: 2px 21px, 9px 15px, 16px 9px, 23px 3px;
+  background-image: linear-gradient(90deg, rgba(245, 184, 61, 0) 2px, #f5b83d 2px, #f5b83d 7px, rgba(245, 184, 61, 0) 7px), linear-gradient(90deg, rgba(245, 184, 61, 0) 9px, #f5b83d 9px, #f5b83d 14px, rgba(245, 184, 61, 0) 14px), linear-gradient(90deg, rgba(245, 184, 61, 0) 16px, #f5b83d 16px, #f5b83d 21px, rgba(245, 184, 61, 0) 21px), linear-gradient(90deg, rgba(231, 235, 210, 0) 23px, rgba(231, 235, 210, 0.2) 23px, rgba(231, 235, 210, 0.2) 28px, rgba(231, 235, 210, 0) 28px);
+  background-size: 30px 6px, 30px 12px, 30px 18px, 30px 24px;
+  background-position: 50% 21px, 50% 15px, 50% 9px, 50% 3px;
   background-repeat: no-repeat;
 }
 
 #outer #main .blurb ul.required-tags li > a > span.rating-explicit {
-  background-image: linear-gradient(#f2684a, #f2684a), linear-gradient(#f2684a, #f2684a), linear-gradient(#f2684a, #f2684a), linear-gradient(#f2684a, #f2684a);
-  background-size: 5px 6px, 5px 12px, 5px 18px, 5px 24px;
-  background-position: 2px 21px, 9px 15px, 16px 9px, 23px 3px;
+  background-image: linear-gradient(90deg, rgba(242, 104, 74, 0) 2px, #f2684a 2px, #f2684a 7px, rgba(242, 104, 74, 0) 7px), linear-gradient(90deg, rgba(242, 104, 74, 0) 9px, #f2684a 9px, #f2684a 14px, rgba(242, 104, 74, 0) 14px), linear-gradient(90deg, rgba(242, 104, 74, 0) 16px, #f2684a 16px, #f2684a 21px, rgba(242, 104, 74, 0) 21px), linear-gradient(90deg, rgba(242, 104, 74, 0) 23px, #f2684a 23px, #f2684a 28px, rgba(242, 104, 74, 0) 28px);
+  background-size: 30px 6px, 30px 12px, 30px 18px, 30px 24px;
+  background-position: 50% 21px, 50% 15px, 50% 9px, 50% 3px;
   background-repeat: no-repeat;
 }
 
 #outer #main .blurb ul.required-tags li > a > span.rating-notrated {
-  background-image: linear-gradient(rgba(231, 235, 210, 0.2), rgba(231, 235, 210, 0.2)), linear-gradient(rgba(231, 235, 210, 0.2), rgba(231, 235, 210, 0.2)), linear-gradient(rgba(231, 235, 210, 0.2), rgba(231, 235, 210, 0.2)), linear-gradient(rgba(231, 235, 210, 0.2), rgba(231, 235, 210, 0.2));
-  background-size: 5px 6px, 5px 12px, 5px 18px, 5px 24px;
-  background-position: 2px 21px, 9px 15px, 16px 9px, 23px 3px;
+  background-image: linear-gradient(90deg, rgba(231, 235, 210, 0) 2px, rgba(231, 235, 210, 0.2) 2px, rgba(231, 235, 210, 0.2) 7px, rgba(231, 235, 210, 0) 7px), linear-gradient(90deg, rgba(231, 235, 210, 0) 9px, rgba(231, 235, 210, 0.2) 9px, rgba(231, 235, 210, 0.2) 14px, rgba(231, 235, 210, 0) 14px), linear-gradient(90deg, rgba(231, 235, 210, 0) 16px, rgba(231, 235, 210, 0.2) 16px, rgba(231, 235, 210, 0.2) 21px, rgba(231, 235, 210, 0) 21px), linear-gradient(90deg, rgba(231, 235, 210, 0) 23px, rgba(231, 235, 210, 0.2) 23px, rgba(231, 235, 210, 0.2) 28px, rgba(231, 235, 210, 0) 28px);
+  background-size: 30px 6px, 30px 12px, 30px 18px, 30px 24px;
+  background-position: 50% 21px, 50% 15px, 50% 9px, 50% 3px;
   background-repeat: no-repeat;
 }
 
 #outer #main .blurb ul.required-tags li > a > span.warning-yes:before {
-  left: 2px;
+  left: 50%;
+  margin-left: -13px;
   top: 3px;
   width: 0;
   height: 0;
@@ -749,7 +856,8 @@ h6,
 }
 
 #outer #main .blurb ul.required-tags li > a > span.warning-choosenotto:before {
-  left: 2px;
+  left: 50%;
+  margin-left: -13px;
   top: 3px;
   width: 0;
   height: 0;
@@ -773,7 +881,8 @@ h6,
 }
 
 #outer #main .blurb ul.required-tags li > a > span.warning-no:before {
-  left: 2px;
+  left: 50%;
+  margin-left: -13px;
   top: 3px;
   width: 0;
   height: 0;
@@ -783,7 +892,8 @@ h6,
 }
 
 #outer #main .blurb ul.required-tags li > a > span.warning-no:after {
-  left: 7.04px;
+  left: 50%;
+  margin-left: -7.96px;
   top: 9.3px;
   width: 0;
   height: 0;
@@ -793,7 +903,8 @@ h6,
 }
 
 #outer #main .blurb ul.required-tags li > a > span.category-het:before {
-  left: 1px;
+  left: 50%;
+  margin-left: -14px;
   top: 5px;
   width: 20px;
   height: 20px;
@@ -802,7 +913,8 @@ h6,
 }
 
 #outer #main .blurb ul.required-tags li > a > span.category-het:after {
-  left: 9px;
+  left: 50%;
+  margin-left: -6px;
   top: 5px;
   width: 20px;
   height: 20px;
@@ -811,7 +923,8 @@ h6,
 }
 
 #outer #main .blurb ul.required-tags li > a > span.category-slash:before {
-  left: 1px;
+  left: 50%;
+  margin-left: -14px;
   top: 5px;
   width: 20px;
   height: 20px;
@@ -820,7 +933,8 @@ h6,
 }
 
 #outer #main .blurb ul.required-tags li > a > span.category-slash:after {
-  left: 9px;
+  left: 50%;
+  margin-left: -6px;
   top: 5px;
   width: 20px;
   height: 20px;
@@ -829,7 +943,8 @@ h6,
 }
 
 #outer #main .blurb ul.required-tags li > a > span.category-femslash:before {
-  left: 1px;
+  left: 50%;
+  margin-left: -14px;
   top: 5px;
   width: 20px;
   height: 20px;
@@ -838,7 +953,8 @@ h6,
 }
 
 #outer #main .blurb ul.required-tags li > a > span.category-femslash:after {
-  left: 9px;
+  left: 50%;
+  margin-left: -6px;
   top: 5px;
   width: 20px;
   height: 20px;
@@ -848,7 +964,8 @@ h6,
 
 #outer #main .blurb ul.required-tags li > a > span.category-gen:before {
   border: 3px solid #5cc8a0;
-  left: 4px;
+  left: 50%;
+  margin-left: -11px;
   top: 4px;
   width: 22px;
   height: 22px;
@@ -857,7 +974,8 @@ h6,
 
 #outer #main .blurb ul.required-tags li > a > span.category-none:before {
   border: 2.5px dashed rgba(231, 235, 210, 0.35);
-  left: 4px;
+  left: 50%;
+  margin-left: -11px;
   top: 4px;
   width: 22px;
   height: 22px;
@@ -866,7 +984,8 @@ h6,
 
 #outer #main .blurb ul.required-tags li > a > span.category-other:before {
   border: 3px solid #f5b83d;
-  left: 4px;
+  left: 50%;
+  margin-left: -11px;
   top: 4px;
   width: 22px;
   height: 22px;
@@ -874,7 +993,8 @@ h6,
 }
 
 #outer #main .blurb ul.required-tags li > a > span.category-other:after {
-  left: 12px;
+  left: 50%;
+  margin-left: -3px;
   top: 12px;
   width: 6px;
   height: 6px;
@@ -884,11 +1004,14 @@ h6,
 
 #outer #main .blurb ul.required-tags li > a > span.category-multi {
   background-image: radial-gradient(circle at 15px 9.5px, rgba(245, 184, 61, 0) 4.6px, #f5b83d 5px, #f5b83d 7.5px, rgba(245, 184, 61, 0) 7.9px);
+  background-size: 30px 30px;
+  background-position: 50% 0;
   background-repeat: no-repeat;
 }
 
 #outer #main .blurb ul.required-tags li > a > span.category-multi:before {
-  left: 1px;
+  left: 50%;
+  margin-left: -14px;
   top: 12px;
   width: 15px;
   height: 15px;
@@ -897,7 +1020,8 @@ h6,
 }
 
 #outer #main .blurb ul.required-tags li > a > span.category-multi:after {
-  left: 14px;
+  left: 50%;
+  margin-left: -1px;
   top: 12px;
   width: 15px;
   height: 15px;
@@ -907,7 +1031,8 @@ h6,
 
 #outer #main .blurb ul.required-tags li > a > span.complete-yes:before {
   border: 3px solid #5cc8a0;
-  left: 3px;
+  left: 50%;
+  margin-left: -12px;
   top: 3px;
   width: 24px;
   height: 24px;
@@ -915,7 +1040,6 @@ h6,
 }
 
 #outer #main .blurb ul.required-tags li > a > span.complete-yes:after {
-  left: 12.5px;
   top: 7.5px;
   width: 5.5px;
   height: 10px;
@@ -923,11 +1047,14 @@ h6,
   border-width: 0 2.5px 2.5px 0;
   transform: rotate(45deg);
   background: none;
+  left: 50%;
+  margin-left: -2.5px;
 }
 
 #outer #main .blurb ul.required-tags li > a > span.complete-no:before {
   background: conic-gradient(#e7ebd2 0 50%, rgba(231, 235, 210, 0.2) 50% 100%);
-  left: 3px;
+  left: 50%;
+  margin-left: -12px;
   top: 3px;
   width: 24px;
   height: 24px;
@@ -935,7 +1062,8 @@ h6,
 }
 
 #outer #main .blurb ul.required-tags li > a > span.complete-no:after {
-  left: 6px;
+  left: 50%;
+  margin-left: -9px;
   top: 6px;
   width: 18px;
   height: 18px;
@@ -945,7 +1073,8 @@ h6,
 
 #outer #main .blurb ul.required-tags li > a > span.external-work:before {
   border: 3px solid rgba(231, 235, 210, 0.35);
-  left: 3px;
+  left: 50%;
+  margin-left: -12px;
   top: 3px;
   width: 24px;
   height: 24px;
@@ -953,7 +1082,6 @@ h6,
 }
 
 #outer #main .blurb ul.required-tags li > a > span.external-work:after {
-  left: 9px;
   top: 9px;
   width: 12px;
   height: 12px;
@@ -961,6 +1089,8 @@ h6,
   background-size: 12px 12px, 9px 2.5px, 2.5px 9px;
   background-position: 0 0, 3px 0, 9.5px 0;
   background-repeat: no-repeat;
+  left: 50%;
+  margin-left: -6px;
 }
 
 #outer #main .blurb p.datetime {
@@ -1743,7 +1873,7 @@ h6,
 }
 
 #outer #main li.blurb .header ul.required-tags {
-  margin: 0 6.5em 0.7em 0;
+  margin: 0 56px 0.8em -13px;
 }
 
 #outer #main ol.pagination li.previous a,
