@@ -10405,6 +10405,42 @@ h2,
   color: #ff9cc3;
 }
 
+#outer #main.inbox-show fieldset.actions a.check_all,
+#outer #main.inbox-show fieldset.actions a.check_none {
+  color: #2a1b22;
+  -webkit-text-fill-color: #2a1b22;
+  text-shadow: none;
+}
+
+#outer #main.inbox-show fieldset.actions a.check_all:hover,
+#outer #main.inbox-show fieldset.actions a.check_none:hover,
+#outer #main.inbox-show fieldset.actions a.check_all:focus,
+#outer #main.inbox-show fieldset.actions a.check_none:focus {
+  color: #c0255f;
+  -webkit-text-fill-color: #c0255f;
+}
+
+#outer #main div.draft,
+#outer #workskin .draft {
+  border-radius: 0;
+  --ink-ivory: #22171c;
+  --ink-text: #2f2027;
+  --ink-muted: #5d4450;
+  --ink-sage: #6f5d66;
+  --ink-platinum-light: #3a2a31;
+  --ink-platinum: #4a3340;
+  --ink-platinum-deep: #4f5663;
+  --ink-visited: #665c70;
+  --ink-note: #5b4a52;
+  --ink-rose: #c0255f;
+  --ink-glint: #c0255f;
+  --ink-facet: #c0255f;
+  --ink-topaz: #a64a16;
+  --ink-ruby: #b3243d;
+  --foil: linear-gradient(180deg, #6b717c 0%, #9aa0aa 22%, #b3b8c1 30%, #7c828d 46%, #2b2f37 50%, #363a43 53%, #4a4f58 62%, #5d636d 78%, #6a707b 82%, #8e949f 100%);
+  color: var(--ink-text);
+}
+
 :root {
   --sc: #0000 1.3px, #0d0a0c 1.7px 4.6px, #0000 5px;
   --lace-lr: radial-gradient(circle at 100% 50%, var(--sc)), radial-gradient(circle at 1.6px 50%, #0d0a0c 0.9px, #0000 1.4px), radial-gradient(circle at 0 50%, var(--sc)), radial-gradient(circle at 6.4px 50%, #0d0a0c 0.9px, #0000 1.4px);
