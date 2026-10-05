@@ -6227,6 +6227,18 @@ li.comment div.icon:hover:after,
   margin: 3px 11px;
 }
 
+li.blurb .header:has(>ul.required-tags) {
+  display: flex;
+  flex-direction: column;
+}
+
+li.blurb .header ul.required-tags {
+  position: static;
+  order: -1;
+  margin: -68px 0 44px -2px;
+  padding: 0 126px 0 0;
+}
+
 img[src*="lockblue"] {
   box-sizing: border-box;
   width: 15px;
