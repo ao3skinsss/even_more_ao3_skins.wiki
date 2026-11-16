@@ -11426,3 +11426,83 @@ html {
     radial-gradient(ellipse 7.29% 7.29% at 11.72% 48.46%, #EFA6BC 97%, transparent),
     radial-gradient(ellipse 18.5% 18.5% at 50% 50%, #EFA6BC 97%, transparent) !important;
 }
+
+#outer.filtering {
+  right: auto !important;
+}
+
+#outer.filtering #inner #main form.filters {
+  position: fixed !important;
+  top: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  left: auto !important;
+  z-index: 400 !important;
+  box-sizing: border-box !important;
+  width: 86% !important;
+  min-width: 0 !important;
+  max-width: 30em !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  background: #FFFCF6 !important;
+  border: none !important;
+  border-left: 1px solid rgba(239,166,188,.70) !important;
+  border-radius: 22px 0 0 22px !important;
+  box-shadow: -12px 0 36px rgba(75,35,55,.18), 0 0 0 100vmax rgba(75,35,55,.38) !important;
+}
+
+#outer.filtering #inner #main form.filters > fieldset {
+  position: relative !important;
+  z-index: 450 !important;
+  box-sizing: border-box !important;
+  min-height: 100% !important;
+  margin: 0 !important;
+  padding: 1.8em 1.6em 2.4em !important;
+  border: none !important;
+}
+
+#outer.filtering #inner #main form.filters p.narrow-shown {
+  display: block !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#outer.filtering #inner #main form.filters #leave_filters {
+  display: block !important;
+  position: fixed !important;
+  top: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  z-index: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+}
+
+#outer.filtering #inner #main form.filters #leave_filters:before {
+  content: "×" !important;
+  display: block !important;
+  position: absolute !important;
+  top: 16px !important;
+  left: 7% !important;
+  box-sizing: border-box !important;
+  width: 34px !important;
+  height: 34px !important;
+  margin: 0 0 0 -17px !important;
+  background: #FFFCF6 !important;
+  border: 1px solid rgba(239,166,188,.75) !important;
+  border-radius: 50% !important;
+  box-shadow: 0 4px 14px rgba(75,35,55,.22) !important;
+  color: #4B2337 !important;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+  font-size: 21px !important;
+  font-weight: normal !important;
+  letter-spacing: 0 !important;
+  line-height: 31px !important;
+  text-align: center !important;
+  text-indent: 0 !important;
+}
